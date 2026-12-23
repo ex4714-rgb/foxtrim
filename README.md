@@ -42,12 +42,12 @@ Real before-and-after runs captured on **Windows 10 (Intel Core i3 2nd Gen 2C/4T
     <th width="50%">With FoxTrim Active — <code>28.06</code> (+4.2%)</th>
   </tr>
   <tr>
-    <td><img src="./assets/jetstream-stock.png" alt="JetStream 3.0 stock Firefox 26.92" /></td>
-    <td><img src="./assets/jetstream-foxtrim.png" alt="JetStream 3.0 with FoxTrim 28.06" /></td>
+    <td><img src="https://foxtrim.the-agency.eu.cc/assets/jetstream-stock.png" alt="JetStream 3.0 stock Firefox 26.92" /></td>
+    <td><img src="https://foxtrim.the-agency.eu.cc/assets/jetstream-foxtrim.jpeg" alt="JetStream 3.0 with FoxTrim 28.06" /></td>
   </tr>
   <tr>
     <td><sub>Clean baseline run before applying FoxTrim profile.</sub></td>
-    <td><sub>Measured higher even with a second active tab open (Google AI Studio).</sub></td>
+    <td><sub>Measured higher after FoxTrim ON.</sub></td>
   </tr>
 </table>
 
@@ -59,8 +59,8 @@ Real before-and-after runs captured on **Windows 10 (Intel Core i3 2nd Gen 2C/4T
     <th width="50%">With FoxTrim Active — <code>3.59 ± 0.12</code> (+5.3%)</th>
   </tr>
   <tr>
-    <td><img src="./assets/speedometer-stock.png" alt="Speedometer 3.1 stock Firefox 3.41" /></td>
-    <td><img src="./assets/speedometer-foxtrim.png" alt="Speedometer 3.1 with FoxTrim 3.59" /></td>
+    <td><img src="https://foxtrim.the-agency.eu.cc/assets/speedometer-stock.png" alt="Speedometer 3.1 stock Firefox 3.41" /></td>
+    <td><img src="https://foxtrim.the-agency.eu.cc/assets/speedometer-foxtrim.png" alt="Speedometer 3.1 with FoxTrim 3.59" /></td>
   </tr>
   <tr>
     <td><sub>Baseline DOM/CSS/JS responsiveness and ±0.18 frame variance.</sub></td>
