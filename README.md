@@ -1,7 +1,7 @@
 # FoxTrim
 
 <p align="center">
-  <img src="./assets/hero-workstation.jpg" alt="FoxTrim dark workstation showcase" width="100%" />
+  <img src="https://i.postimg.cc/vmrnzRQR/foxtrim-logo.png" alt="FoxTrim dark workstation showcase" width="100%" />
 </p>
 
 **Lightweight, zero-bloat Firefox performance, multi-tab memory, SSD, and connection optimizer for Windows.**  
