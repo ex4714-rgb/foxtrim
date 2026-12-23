@@ -72,7 +72,7 @@ Real before-and-after runs captured on **Windows 10 (Intel Core i3 2nd Gen 2C/4T
 
 ## Quick Setup
 
-1. **[Download the release archive](([https://github.com/ex4714-rgb/FoxTrim/archive/refs/tags/beta.zip](https://github.com/ex4714-rgb/foxtrim/archive/refs/tags/v.1.zip))** (or clone this repository) and extract all files into a normal folder (e.g. `Desktop\FoxTrim`).
+1. **[Download the release archive]([[https://github.com/ex4714-rgb/foxtrim/archive/refs/tags/v.1.zip](https://github.com/ex4714-rgb/foxtrim/archive/refs/tags/v.1.zip)](https://github.com/ex4714-rgb/foxtrim/archive/refs/tags/v.1.zip))** (or clone this repository) and extract all files into a normal folder (e.g. `Desktop\FoxTrim`).
 2. **Close Firefox completely** (make sure no background `firefox.exe` window remains open).
 3. **Double-click `Build-EXE.bat`**:
    - Locates `csc.exe` (Windows built-in .NET Framework 4.0+ C# compiler).
